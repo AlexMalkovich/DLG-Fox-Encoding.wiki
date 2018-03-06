@@ -61,7 +61,7 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ![](https://image.ibb.co/dz5HdS/4.png)
 
-* Video Scale Resolution In A Range Including From : (320x240p >> 7680x4320p) + Manual input (WxH).
+* Video Scale Resolution In A Range Including From : (320x240p >> 7680x4320p) + Manual Input (WxH).
 
 ![](https://image.ibb.co/kxDEQ7/4a.png)
 
