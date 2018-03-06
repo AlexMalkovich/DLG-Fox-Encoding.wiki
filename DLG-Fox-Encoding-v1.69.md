@@ -109,7 +109,7 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ***
 
-* Encoding Presets :  H.264 (AMD)
+* Usage Presets :  H.264 (AMD)
 
 ![](https://image.ibb.co/dAqm57/8a.png)
 
