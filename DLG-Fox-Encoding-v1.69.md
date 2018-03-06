@@ -129,14 +129,14 @@ Welcome to the DLG-Fox-Encoding wiki!
 ***
 
 * Selection Option (Aspect / Ratio).
-* * Video Output Conversions and Playback Aspect Ratio Preview.
+* *Video Output Conversions and Playback Aspect Ratio Preview.
 
 ![](https://image.ibb.co/m3n8k7/9.png)
 
 ***
 
 * Option of Editing Volume Level With Range : (-25db / +25db) § (Scale +/- 1).
-* * Video Output Conversions and Playback Volume Preview.
+* *Video Output Conversions and Playback Volume Preview.
 
 ![](https://image.ibb.co/gvTndS/10.png)
 
