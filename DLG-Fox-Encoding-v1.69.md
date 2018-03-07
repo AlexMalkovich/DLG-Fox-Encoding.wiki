@@ -110,12 +110,26 @@ Welcome to the DLG-Fox-Encoding wiki!
 ***
 
 * Usage Presets :  H.264 (AMD)
+1. transcoding               
+2. ultralowlatency
+3. lowlatency 
+4. webcam
 
 ![](https://image.ibb.co/dAqm57/8a.png)
 
 ***
 
 * Encoding Presets :  H.265 (NVE)
+1. slow
+2. medium
+3. fast    
+4. hp
+5. hq
+6. bd 
+7. ll
+8. llhq 
+9. llhp
+10. lossless
 
 ![](https://image.ibb.co/j5djsn/8b.png)
 
