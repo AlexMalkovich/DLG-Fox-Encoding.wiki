@@ -208,7 +208,7 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ***
 
-* Deinterlace Video :
+* Deinterlace Filter :
 * Off
 * Spatial
 * Slow
