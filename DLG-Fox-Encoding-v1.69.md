@@ -226,7 +226,8 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ***
 
-* NLMeans (Non-Local Means) Filter. (Range: H=1/30, R=0/99, T=0/99) § (Scale +/- 1).
+* NLMeans (Non-Local Means) Filter :
+* *(Range: H=1/30, R=0/99, T=0/99) § (Scale +/- 1).
 * h - averaging weight decay parameter (larger values give smoother videos). 
 * range - spatial search range (default=3), should be odd number. 
 * temporal - number of frames to include into search (default=2).
