@@ -219,8 +219,8 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ***
 
-* Denoise Video :
-* hqdn3d Filter (Range 0-20 § Scale +/- 1).
+* Denoise Filter :
+* hqdn3d Video Filter *(Range 0-20 § Scale +/- 1).
 
 ![](https://image.ibb.co/jBc5F7/18.png)
 
@@ -236,8 +236,8 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 ***
 
-Deblock video :
-Deblock  Filter (Range 0-20 § Scale +/- 1).
+Deblock Filter :
+* Deblock Video Filter *(Range 0-20 § Scale +/- 1).
 
 ![](https://image.ibb.co/k6UP8S/19.png)
 
