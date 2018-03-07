@@ -204,7 +204,7 @@ Welcome to the DLG-Fox-Encoding wiki!
 
 * Optional Video Filters :
 
-![](https://image.ibb.co/k2SGNn/xxxyyy.png)
+![](https://image.ibb.co/e6YUQ7/zhhxy.png)
 
 ***
 
