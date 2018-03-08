@@ -1,1 +1,0 @@
-* **DLG Fox Encoding V.1.69 Beta x32/x64 Tested on Systems Win7 (x32/x64) - Win10 (x32/x64)**
